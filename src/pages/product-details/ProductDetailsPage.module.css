@@ -1,0 +1,185 @@
+.card {
+  display: grid;
+  grid-template-columns: minmax(320px, 520px) 1fr;
+  gap: 28px;
+  align-items: stretch;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 28px;
+  padding: 28px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+}
+
+.imageWrapper {
+  background: linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
+  border-radius: 24px;
+  min-height: 520px;
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  max-width: 440px;
+  max-height: 440px;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.infoCard {
+  padding: 18px;
+  border-radius: 18px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.infoLabel {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.price {
+  font-size: 28px;
+  color: #059669;
+}
+
+.infoValue {
+  font-size: 22px;
+  color: #111827;
+}
+
+.statePanel {
+  padding: 18px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #eff6ff 0%, #f8fbff 100%);
+  border: 1px solid #bfdbfe;
+}
+
+.stateTitle {
+  margin: 0 0 12px;
+  font-size: 16px;
+  color: #1d4ed8;
+}
+
+.stateText {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #1e3a8a;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.addButton,
+.removeButton,
+.backButton {
+  border: none;
+  border-radius: 16px;
+  min-height: 46px;
+  padding: 0 18px;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, opacity 0.2s ease;
+}
+
+.addButton:hover,
+.removeButton:hover:not(:disabled),
+.backButton:hover {
+  transform: translateY(-1px);
+}
+
+.addButton {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 10px 18px rgba(37, 99, 235, 0.18);
+}
+
+.removeButton {
+  background: #f59e0b;
+  color: #ffffff;
+}
+
+.removeButton:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.backButton {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.loadingBox,
+.errorBox {
+  padding: 28px;
+  border-radius: 22px;
+  background: #ffffff;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+  margin-bottom: 20px;
+}
+
+.errorBox {
+  color: #b91c1c;
+}
+
+@media (max-width: 900px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+
+  .imageWrapper {
+    min-height: 320px;
+    padding: 24px;
+  }
+
+  .image {
+    max-width: 320px;
+    max-height: 320px;
+  }
+}
+
+@media (max-width: 640px) {
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .addButton,
+  .removeButton,
+  .backButton {
+    width: 100%;
+  }
+
+  .imageWrapper {
+    min-height: 260px;
+    padding: 18px;
+  }
+
+  .image {
+    max-width: 240px;
+    max-height: 240px;
+  }
+}

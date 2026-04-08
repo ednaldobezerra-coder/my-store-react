@@ -1,0 +1,179 @@
+.card {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 46px rgba(15, 23, 42, 0.12);
+}
+
+.imageWrap {
+  background: linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
+  padding: 18px;
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image {
+  width: 100%;
+  max-width: 220px;
+  height: 220px;
+  object-fit: contain;
+  display: block;
+}
+
+.cardBody {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.category {
+  display: inline-flex;
+  align-self: flex-start;
+  background: #eef2ff;
+  color: #4338ca;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 999px;
+  text-transform: capitalize;
+}
+
+.productTitle {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.35;
+  color: #0f172a;
+  min-height: 48px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.description {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #64748b;
+  min-height: 64px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.price {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+  color: #059669;
+}
+
+.stock {
+  margin: 0;
+  font-size: 13px;
+  color: #475569;
+  text-align: right;
+}
+
+.cartInfo {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cardActions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.detailsButton,
+.addButton,
+.removeButton {
+  border: none;
+  border-radius: 14px;
+  min-height: 44px;
+  padding: 0 16px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, opacity 0.2s ease;
+}
+
+.detailsButton:hover,
+.addButton:hover,
+.removeButton:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.detailsButton {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.addButton {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 10px 18px rgba(37, 99, 235, 0.18);
+}
+
+.removeButton {
+  grid-column: 1 / -1;
+  background: #f59e0b;
+  color: #ffffff;
+}
+
+.removeButton:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .cardActions {
+    grid-template-columns: 1fr;
+  }
+
+  .removeButton {
+    grid-column: auto;
+  }
+
+  .detailsButton,
+  .addButton,
+  .removeButton {
+    width: 100%;
+  }
+
+  .imageWrap {
+    min-height: 220px;
+  }
+
+  .image {
+    max-width: 180px;
+    height: 180px;
+  }
+}

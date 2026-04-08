@@ -1,0 +1,134 @@
+.header {
+  margin-bottom: 28px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1.4fr auto;
+  gap: 24px;
+  align-items: center;
+  padding: 30px;
+  border-radius: 28px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(239, 246, 255, 0.98) 100%);
+  border: 1px solid rgba(191, 219, 254, 0.8);
+  box-shadow:
+    0 24px 50px rgba(15, 23, 42, 0.10),
+    inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+.highlightHeader .content {
+  background:
+    radial-gradient(circle at top right, rgba(59, 130, 246, 0.18), transparent 30%),
+    linear-gradient(135deg, #ffffff 0%, #eff6ff 55%, #dbeafe 100%);
+  border: 1px solid rgba(147, 197, 253, 0.95);
+  box-shadow:
+    0 28px 60px rgba(37, 99, 235, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.textBlock {
+  display: flex;
+  flex-direction: column;
+}
+
+.badge {
+  margin: 0 0 12px;
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.title {
+  margin: 0;
+  font-size: 38px;
+  line-height: 1.1;
+  color: #0f172a;
+}
+
+.subtitle {
+  margin: 12px 0 0;
+  max-width: 760px;
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.actionsPanel {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  padding: 14px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  backdrop-filter: blur(6px);
+}
+
+.primaryButton,
+.secondaryButton {
+  border: none;
+  border-radius: 16px;
+  min-height: 46px;
+  padding: 0 18px;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.primaryButton:hover,
+.secondaryButton:hover {
+  transform: translateY(-1px);
+}
+
+.primaryButton {
+  background: #0f172a;
+  color: #ffffff;
+  box-shadow: 0 12px 22px rgba(15, 23, 42, 0.20);
+}
+
+.secondaryButton {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 12px 22px rgba(37, 99, 235, 0.20);
+}
+
+@media (max-width: 900px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .actionsPanel {
+    justify-content: stretch;
+  }
+}
+
+@media (max-width: 640px) {
+  .content {
+    padding: 22px;
+    border-radius: 22px;
+  }
+
+  .title {
+    font-size: 30px;
+  }
+
+  .actionsPanel {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .primaryButton,
+  .secondaryButton {
+    width: 100%;
+  }
+}
